@@ -6,16 +6,16 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="../main-style.css" />
-    <link rel="stylesheet" href="../pages-styles.css">
-    <link rel="stylesheet" href="../order.css">
-    <title>Order Online</title>
+    <link rel="stylesheet" href="../main-style.css?v=20260509" />
+    <link rel="stylesheet" href="../pages-styles.css?v=20260509">
+    <link rel="stylesheet" href="../order.css?v=20260509">
+    <title>Order Online – Promotion</title>
 </head>
 
 <body>
     <nav>
         <div class="logo">
-            <h1>Scooby's Cafe & Restaurant</h1>
+            <h1>Scooby's Cafe &amp; Restaurant</h1>
         </div>
         <div class="navi-menu">
             <ul>
@@ -27,19 +27,15 @@
             </ul>
         </div>
     </nav>
-    <!--header-->
-    <!-- <h3 class="logo">Scooby's Cafe & Restaurent | Order Foods | <a href="./onlineorder.html">Home</a></h3> -->
-    <!--<input type="checkbox" id="cart">-->
-    <label for="cart" class="label-cart"><img src="../Images/shopping-cart-2-fill.svg"></label>
+
+    <label for="cart" class="label-cart"><img src="../Images/shopping-cart-2-fill.svg" alt="cart"></label>
 
     <!--main-dashboard-->
-
     <div class="dashboard">
         <div class="dashboard-banner">
-            <img src="../Images/14.jpg">
+            <img src="../Images/14.jpg" alt="banner">
             <div class="banner-promo">
-                <h1><span>50% OFF</span>
-                    Tasty Food<br> On Your Hand</h1><br>Only In this Week !!
+                <h1><span>50% OFF</span> Tasty Food<br> On Your Hand</h1><br>Only In this Week !!
             </div>
         </div>
 
@@ -54,115 +50,89 @@
         </div><br>
 
         <div class="dashboard-content">
-
             <div class="dashboard-card">
-                <img class="card-image" src="../Images/5.jpg">
+                <img class="card-image" src="../Images/5.jpg" alt="Choco-berry Pizza">
                 <div class="card-details">
                     <h4>Choco-berry Pizza<span>Rs:990.00</span></h4>
                     <p>Medium Pizza with Chocolate and red strawberry.</p>
-                    <p class="card-time"><img src="../Images/time-fill.svg"></span>&nbsp15-30 mins<button
-                            class="addtocart">Add to Cart</button></p>
+                    <p class="card-time"><img src="../Images/time-fill.svg" alt="time">&nbsp;15-30 mins<button class="addtocart">Add to Cart</button></p>
                 </div>
             </div>
 
             <div class="dashboard-card">
-                <img class="card-image" src="../Images/9.jpg">
+                <img class="card-image" src="../Images/9.jpg" alt="Chilly Burritos">
                 <div class="card-details">
                     <h4>Chilly Burritos<span>Rs:600.00</span></h4>
-                    <p>burritoes made with really special recipy with vegitables.</p>
-                    <p class="card-time"><img src="../Images/time-fill.svg">&nbsp15-30 mins<button class="addtocart">Add
-                            to Cart</button></p>
+                    <p>Burritos made with a really special recipe with vegetables.</p>
+                    <p class="card-time"><img src="../Images/time-fill.svg" alt="time">&nbsp;15-30 mins<button class="addtocart">Add to Cart</button></p>
                 </div>
             </div>
 
             <div class="dashboard-card">
-                <img class="card-image" src="../Images/12.jpg">
+                <img class="card-image" src="../Images/12.jpg" alt="Hot Korean Ramen">
                 <div class="card-details">
-                    <h4>Hot korean ramen<span>Rs:950.00</span></h4>
-                    <p>Made by special recipy with imported handmade noodles made by fine rice.</p>
-                    <p class="card-time"><img src="../Images/time-fill.svg">&nbsp15-30 mins<button class="addtocart">Add
-                            to Cart</button></p>
+                    <h4>Hot Korean Ramen<span>Rs:950.00</span></h4>
+                    <p>Made by special recipe with imported handmade noodles made by fine rice.</p>
+                    <p class="card-time"><img src="../Images/time-fill.svg" alt="time">&nbsp;15-30 mins<button class="addtocart">Add to Cart</button></p>
                 </div>
             </div>
-
         </div>
-
     </div>
+
     <!--order-dashboard-->
     <div class="dashboard-order">
         <h3>Order Menu</h3>
         <div class="order-address">
-            <p>Delevery Address</p>
+            <p>Delivery Address</p>
             <h4>550/ A/ King Street, Kandy</h4>
         </div>
         <div class="order-time">
-            <span class="clock"></span>35 mins&nbsp<img src="../Images/time-fill.svg">&nbsp&nbsp2KM&nbsp<img
-                src="../Images/map-pin-2-fill.svg">
+            <span class="clock"></span>35 mins&nbsp;<img src="../Images/time-fill.svg" alt="time">&nbsp;&nbsp;2KM&nbsp;<img src="../Images/map-pin-2-fill.svg" alt="map">
         </div><br>
 
         <hr class="divider">
         <div class="order-wrapper">
-            <div class="order-card">
-                <img class="order-image" src="../Images/12.jpg">
-                <div class="order-detail">
-                    <p>Hot korean ramen</p>
-                    X<i class="fas fa-time"></i> <input type="text" value="1">
-                </div>
-                <h4 class="order-price">Rs950.00</h4>
-            </div>
-            <div class="order-card">
-                <img class="order-image" src="../Images/7.jpg">
-                <div class="order-detail">
-                    <p>Chicken Kottu</p>
-                    X<i class="fas fa-time"></i> <input type="text" value="2">
-                </div>
-                <h4 class="order-price">Rs:570.00</h4>
-            </div>
+            <p class="empty-cart">Your cart is empty. Add items from the menu to continue.</p>
         </div>
 
         <hr class="divider">
         <div class="order-total">
-            <p>Subtotal-<span>&nbspRs:5500.00</span></p>
-            <p>Delivery Cost-<span>&nbspRs:400.00</span></p>
+            <p>Subtotal-<span>&nbsp;Rs:0.00</span></p>
+            <p>Delivery Cost-<span>&nbsp;Rs:0.00</span></p>
 
             <div class="order-promo">
                 <input class="input-promo" type="text" placeholder="    Apply Voucher">
                 <button class="button-promo">Find Promo</button>
             </div>
             <hr class="divider">
-            <p>Total<span>&nbspRs:5900.00</span></p>
+            <p>Total<span>&nbsp;Rs:0.00</span></p>
         </div>
-        <a href="./order-html/payment-gateway.html"><button class="checkout" type="submit">
-                checkout
-            </button></a>
-        <script src="../order-js/onlineorder.js"></script>
-        <footer>
-            <div class="col-1-flex">
-                <div class="col-1">
-                    <h1>Contact us</h1>
-                    <p>No 41, Ehelepola Kumarihami Mw, Bogambara, Kandy, Sri lanka</p>
-                    <p><a href="" class="direction">GET DIRECTION</a></p>
-                    <p><a href="tel:+94754462343" class="tel">075 446 2343</a></p>
-                    <p></p>
-                </div>
+        <a href="./payment-gateway.html"><button class="checkout" type="submit">Checkout</button></a>
+    </div>
 
-                <div class="col-1">
-                    <h1>Opening Hours</h1>
-                    <p>Everyday</p>
-                    <p>10:00 am - 09:00 pm</p>
-                </div>
+    <footer>
+        <div class="col-1-flex">
+            <div class="col-1">
+                <h1>Contact us</h1>
+                <p>No 41, Ehelepola Kumarihami Mw, Bogambara, Kandy, Sri Lanka</p>
+                <p><a href="" class="direction">GET DIRECTION</a></p>
+                <p><a href="tel:+94754462343" class="tel">075 446 2343</a></p>
             </div>
+            <div class="col-1">
+                <h1>Opening Hours</h1>
+                <p>Everyday</p>
+                <p>10:00 am - 09:00 pm</p>
+            </div>
+        </div>
+        <div class="media">
+            <ul>
+                <li><a href="mailto:scooby@gmail.com"><img src="../images/socialmedia/envelope.png" alt="email"></a></li>
+                <li><a target="_blank" href="https://web.facebook.com/Scoobyscafekandy"><img src="../images/socialmedia/fb@3x.png" alt="facebook"></a></li>
+                <li><a target="_blank" href="https://www.instagram.com/scoobyscafe_kandy/"><img src="../images/socialmedia/inst@3x.png" alt="instagram"></a></li>
+            </ul>
+        </div>
+    </footer>
 
-            <div class="media">
-                <ul>
-                    <li><a href="mailto:scooby@gmail.com"><img src="images/socialmedia/envelope.png" alt=""></a></li>
-                    <li><a target="_blank" href="https://web.facebook.com/Scoobyscafekandy"><img
-                                src="images/socialmedia/fb@3x.png" alt=""></a></li>
-                    <li><a target="_blank" href="https://www.instagram.com/scoobyscafe_kandy/"><img
-                                src="images/socialmedia/inst@3x.png" alt=""></a></li>
-                </ul>
-            </div>
-        </footer>
+    <script src="../order-js/onlineorder.js?v=20260509"></script>
 </body>
-
 </html>

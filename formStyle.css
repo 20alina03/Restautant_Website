@@ -1,19 +1,19 @@
 /* The popup form - hidden by default */
 .form-popup {
     display: none;
-    position: fixed;
-    bottom: 50px;
-    right: 500px;
-    z-index: 9;
-  }
+    width: 100%;
+    margin: 0 auto;
+}
   
   /* Add styles to the form container */
   .form-container {
-    width: 500px;
+    width: 100%;
     height: 550px;
     background-color:#ffe7c5;
     border-radius: 25px;
     border: 3px solid #d6832a;
+    box-sizing: border-box;
+    padding: 0 74px 23px;
   }
   .topic{
     color: #d6832a;
@@ -22,7 +22,7 @@
 
   /* Full-width input fields */
   .form-container input[type=text], .form-container input[type=password] {
-    width: 50%;
+    width: 100%;
     padding: 10px;
     margin: 5px;;
     border: none;
@@ -56,11 +56,15 @@
     padding: 16px 20px;
     border: none;
     cursor: pointer;
-    width: 50%;
+    width: 100%;
     margin-bottom:10px;
     opacity: 0.8;
     border-radius: 25px;
   }
+
+.form-container input[type=checkbox] {
+  width: auto;
+}
   
   /* Add some hover effects to buttons */
   .form-container .btn:hover, .open-button:hover {

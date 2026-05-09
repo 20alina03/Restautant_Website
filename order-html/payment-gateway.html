@@ -17,28 +17,30 @@
                 
             </div>
 
-            <div class="input-field">
-                <input type="text" class="input" placeholder="Card Number" required>
-                <i class='bx bxl-mastercard'></i>
-            </div>
-            <div class="input-field">
-                <input type="text" class="input" placeholder="Name" required>
-                <i class='bx bx-user'></i>
-            </div>
-            <div class="input-field">
-                <input type="text" class="input" placeholder="Expire Date" required>
-                <i class='bx bxs-calendar'></i>
-            </div>
-            <div class="input-field">
-                <input type="text" class="input" placeholder="CVV" required>
-                <i class='bx bx-lock-alt'></i>
-            </div>
-            
-            <img src="../Images/17.png">
+            <form id="paymentForm">
+                <div class="input-field">
+                    <input type="text" class="input" id="cardNumber" placeholder="Card Number" required>
+                    <i class='bx bxl-mastercard'></i>
+                </div>
+                <div class="input-field">
+                    <input type="text" class="input" id="cardName" placeholder="Name" required>
+                    <i class='bx bx-user'></i>
+                </div>
+                <div class="input-field">
+                    <input type="text" class="input" id="expiryDate" placeholder="Expire Date" required>
+                    <i class='bx bxs-calendar'></i>
+                </div>
+                <div class="input-field">
+                    <input type="text" class="input" id="cvv" placeholder="CVV" required>
+                    <i class='bx bx-lock-alt'></i>
+                </div>
+                
+                <img src="../Images/17.png">
 
-            <div class="input-field">
-                <button type="Submit" class="submit" onclick="openpopup()">Pay</button>
-            </div>
+                <div class="input-field">
+                    <button type="submit" class="submit">Pay</button>
+                </div>
+            </form>
 
             <div class="bottom">
                 <div class="left">
@@ -61,6 +63,6 @@
 </div>
 
 <!---------------------popup------------------------->
-<script src="../order-js/onlineorder.js"></script>
+<script src="../order-js/payment-gateway.js"></script>
 </body>
 </html>

@@ -226,18 +226,66 @@
 
   <!--Java script-->
   <script>
+    const FEEDBACK_STORAGE_KEY = 'scoobys-cafe-feedback';
+
+    function getStoredFeedback() {
+      try {
+        return JSON.parse(localStorage.getItem(FEEDBACK_STORAGE_KEY)) || [];
+      } catch (error) {
+        return [];
+      }
+    }
+
+    function saveFeedback(entries) {
+      localStorage.setItem(FEEDBACK_STORAGE_KEY, JSON.stringify(entries));
+    }
+
+    function renderFeedback() {
+      const feedbackArea = document.querySelector('.feedback-area');
+      const storedFeedback = getStoredFeedback();
+      const userFeedback = feedbackArea.querySelectorAll('.user-feedback');
+
+      userFeedback.forEach((item) => item.remove());
+
+      storedFeedback.slice().reverse().forEach((entry) => {
+        const card = document.createElement('div');
+        card.className = 'flex-box user-feedback';
+        card.innerHTML = `
+          <div class="avatar">
+            <img src="images/iconf.png" alt="Customer feedback">
+          </div>
+          <div class="feedback-content">
+            <h4>${entry.name}</h4>
+            <p>${entry.message}</p>
+          </div>
+        `;
+        feedbackArea.insertBefore(card, feedbackArea.firstChild);
+      });
+    }
+
     document.getElementById('feedbackForm').addEventListener('submit', function (event) {
       event.preventDefault();
-      var name = document.getElementById('name').value;
-      var email = document.getElementById('email').value;
-      var message = document.getElementById('message').value;
 
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
 
+      if (!name || !email || !message) {
+        alert('Please complete all feedback fields.');
+        return;
+      }
 
-      // Show confirmation message
+      const storedFeedback = getStoredFeedback();
+      storedFeedback.push({ name, email, message });
+      saveFeedback(storedFeedback);
+
+      document.getElementById('feedbackForm').reset();
       document.getElementById('feedbackForm').style.display = 'none';
       document.getElementById('confirmation').style.display = 'block';
+      renderFeedback();
     });
+
+    renderFeedback();
   </script>
     <footer>
       <div class="col-1-flex">
